@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos Pro</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet " href="style.css"
+</head>
+<body>
+
+<header>
+    <div class="logo"> V I B R A  E V E N T S  </div> 
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#galeria">Galería</a>
+        <a href="#formulario">Publicar</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<section class="hero" id="inicio">
+    <div class="logo"> 
+    <nav>
+        <h1> V  I  B  R  A   E  V  E  N  T  S  
+
+    <h2>Donde Cada Evento Se Convierte En Una Experiencia Inolvidable.</h2> 
+    <p>Publica y comparte tus eventos especiales.</p>
+    <button onclick="scrollToGallery()">Ver Galería</button>
+</section>
+
+<section class="galeria-section" id="galeria">
+    <h2>Galería de Eventos</h2>
+    <div class="galeria">
+        <div class="card">
+            <img src="imag/imagen1.jpg.jpg" width="400" height="250" alt="Evento">
+            <div class="info">
+                <h3>Concierto 2026</h3>
+                <p>Noche inolvidable llena de música.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="imag/descarga (5).jpg" width="400" height="250" alt="Evento">
+            <div class="info">
+                <h3>Boda Especial</h3>
+                <p>Celebrando el amor.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="imag/descarga (6).jpg" width="400" height="250" alt="Evento">
+            <div class="info">
+                <h3>Graduación</h3>
+                <p>Un logro académico importante.</p>
+            </div>
+        </div>
+    </div>
+
+      <section class="galeria-section" id="galeria">
+    <h2>Galería de Eventos</h2>
+    <div class="galeria">
+        <div class="card">
+            <img src="imag/imagen 8.jpg.jpg" width="400" height="250" alt="Evento">
+            <div class="info">
+                <h3>Baby Shower</h3>
+                <p>Celebración del Nacimiento de un Bebé.</p>
+            </div>
+        </div>
+
+      <div class="card">
+            <img src="imag/imagen 10.jpg.jpg" width="400" height="250" alt="Evento">
+            <div class="info">
+                <h3>Aniversarios</h3>
+                <p>Celebración de el Cumplimiento de un Año.</p>
+            </div>
+        </div>
+</section>
+
+<section class="form-section" id="formulario">
+    <h2>Publicar Nuevo Evento</h2>
+    <form>
+        <input type="text" placeholder="Nombre del evento" required>
+        <textarea placeholder="Descripción del evento" required></textarea>
+        <input type="file">
+        <button type="submit">Publicar</button>
+    </form>
+</section>
+
+<footer id="contacto">
+    <p>© 2026 Eventos Pro | Diseñado para tus mejores recuerdos</p>
+</footer>
+
+<script>
+function scrollToGallery() {
+    document.getElementById("galeria").scrollIntoView({ behavior: "smooth" });
+}
+</script>
+
+</body>
+</html>
